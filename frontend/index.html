@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Refactor Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<div class="container">
+
+<h1>🚀 Smart Refactor Pro</h1>
+
+<input type="file" id="file"><br><br>
+
+<textarea id="code" placeholder="Paste your code here..."></textarea>
+
+<select id="lang">
+  <option>Auto Detect</option>
+  <option>Python</option>
+  <option>JavaScript</option>
+  <option>Java</option>
+  <option>C/C++</option>
+  <option>SQL</option>
+  <option>HTML</option>
+</select>
+
+<div class="buttons">
+    <button onclick="analyze()">🔍 Analyze</button>
+    <button onclick="refactor()">⚙️ Refactor</button>
+    <button onclick="copyCode()">📋 Copy</button>
+    <button onclick="downloadCode()">⬇ Download</button>
+    <button onclick="toggleTheme()">🌗 Theme</button>
+</div>
+
+<div id="loading">⏳ Processing...</div>
+
+<div class="card">
+<h3>⚠️ Issues (<span id="count"></span>)</h3>
+<pre id="issues"></pre>
+</div>
+
+<div class="card">
+<h3>📊 Code Quality</h3>
+<pre id="quality"></pre>
+</div>
+
+<div class="row">
+
+<div class="col">
+<h3>📄 Original Code</h3>
+<pre id="original"></pre>
+</div>
+
+<div class="col">
+<h3>✨ Refactored Code</h3>
+<pre id="output"></pre>
+</div>
+
+</div>
+
+<div class="card">
+<h3>🧪 Test Result</h3>
+<pre id="test"></pre>
+
+<h3>🔥 Score</h3>
+<pre id="score"></pre>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
